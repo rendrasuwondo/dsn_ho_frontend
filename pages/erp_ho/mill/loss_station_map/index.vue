@@ -243,7 +243,7 @@ export default {
           thClass: 'text-center',
           tdClass: 'text-center',
         },
-        { key: 'PRODUCT_NAME', label: 'Fossnir Product Group' },
+        { key: 'product_groups_name', label: 'Fossnir Product Group' },
         {
           key: 'is_active_code',
           label: 'Aktif',
