@@ -676,11 +676,12 @@ export default {
   padding: 0;
   vertical-align: top;
 }
-::v-deep .pks-filter-toggle {
+.toolbar-group ::v-deep .pks-filter-dropdown .dropdown-toggle.pks-filter-toggle {
   min-width: 176px;
-  height: 38px;
-  padding: 0 12px;
-  margin: 0;
+  height: 38px !important;
+  padding: 0 12px !important;
+  margin: 0 !important;
+  margin-top: 0 !important;
   background-color: #ffffff;
   border-color: #ced4da;
   border-radius: 0;
